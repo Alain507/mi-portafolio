@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Mis proyectos</h2>
+<div class="grid">
+    {% for p in proyectos %}
+    <div class="card">
+        <h3>{{ p.nombre }}</h3>
+        <p>{{ p.desc }}</p>
+        <small>{{ p.tech }}</small>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}
