@@ -2,8 +2,48 @@
 
 {% block content %}
 <section class="hero">
-    <h1>Hola, soy Alain Guerra</h1>
-    <p>Abogado · Analista de Fraude · Estudiante de Ciberseguridad</p>
-    <a href="/proyectos">Ver mis proyectos →</a>
+    <div class="hero-content">
+        <div class="hero-text">
+            <p class="hero-saludo">Hola, soy</p>
+            <h1 class="hero-nombre">Alain Guerra</h1>
+            <p class="hero-titulo">Abogado · Analista de Fraude · Estudiante de Ciberseguridad</p>
+            <p class="hero-desc">Perfil híbrido legal-tecnológico con experiencia en prevención de fraude, cumplimiento normativo y ciberseguridad. Basado en Panamá.</p>
+            <div class="hero-botones">
+                <a href="/proyectos" class="btn-primary">Ver proyectos</a>
+                <a href="https://github.com/Alain507" class="btn-secondary" target="_blank">GitHub</a>
+            </div>
+        </div>
+        <div class="hero-foto">
+            <div class="foto-wrapper">
+                <img src="{{ url_for('static', filename='img/foto_perfil.jpg.png') }}" alt="Alain Guerra">
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="skills">
+    <h2 class="section-title">Áreas de Expertise</h2>
+    <div class="skills-grid">
+        <div class="skill-card">
+            <div class="skill-icon">⚖️</div>
+            <h3>Derecho</h3>
+            <p>Abogado idóneo con experiencia en derecho administrativo y cooperativo</p>
+        </div>
+        <div class="skill-card">
+            <div class="skill-icon">🔍</div>
+            <h3>Fraude & AML</h3>
+            <p>Analista de prevención de fraude y protección al consumidor en banca</p>
+        </div>
+        <div class="skill-card">
+            <div class="skill-icon">🛡️</div>
+            <h3>Ciberseguridad</h3>
+            <p>Estudiante activo, CTF competitor y creador de contenido en Kaizen Lab</p>
+        </div>
+        <div class="skill-card">
+            <div class="skill-icon">💻</div>
+            <h3>Desarrollo Web</h3>
+            <p>Python, Flask, HTML/CSS, Git — construyendo soluciones tecnológicas</p>
+        </div>
+    </div>
 </section>
 {% endblock %}
